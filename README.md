@@ -87,6 +87,12 @@ rows("/data/uk-companies/industry/62020-information-technology-consultancy-activ
 * LEI register: [specstream.ai/data/lei](https://specstream.ai/data/lei)
 * Prices: [specstream.ai/pricing](https://specstream.ai/pricing)
 
+## Free tools and open datasets
+
+* Free tools: [Dataset finder](https://specstream.ai/tools/dataset-finder), [VC investor finder](https://specstream.ai/tools/vc-investor-finder), [Global manufacturer finder](https://specstream.ai/tools/global-manufacturer-finder)
+* Open datasets with a DOI on Zenodo: [UK new companies incorporated in 2026](https://zenodo.org/records/24810777), [Venture capital, private equity and hedge fund firms (SEC Form ADV)](https://zenodo.org/records/24814044)
+* Monthly plans: Starter $49, Growth $199, Scale $499 and Enterprise from $2,500, each fee paid back as API credit. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
+
 ## License
 
 MIT. The data keeps the terms of its official source.
